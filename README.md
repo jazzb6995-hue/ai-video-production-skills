@@ -1,4 +1,4 @@
-# AI Video Production Skills
+# Claude Skills for AI Video Production
 
 Two reusable Claude skills for making AI animated series, films, ads and shorts, from idea to final output, with quality control at every step. They are tool-agnostic and work with any image model, video model and voice source.
 
